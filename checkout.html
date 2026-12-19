@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Foodie</h1>
+    <p>Checkout Page</p>
+</header>
+
+<section class="login-box">
+    <h2>Delivery Details</h2>
+
+    <form onsubmit="event.preventDefault(); alert('Checkout demo successful!');">
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <button type="submit">Confirm Order</button>
+    </form>
+
+    <p><a href="cart.html">Back to Cart</a></p>
+</section>
+
+</body>
+</html>
